@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Bright Furture Schools</title>
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="icon" href="./assets/img/schlogo.png" type="image/x-icon"> 
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="top-container">
+            <p>Estate, Plot 3, Road, 1 Centenary Ave, Rumuworlu, Umuola, Rivers</p>
+
+            <div>
+                <a href="contact.html">Contact</a>
+                <a href="admissions.html">Admissions</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-mark">B</span>
+                <span class="logo-text">
+                    BRIGHT FURTURE
+                    <small>SCHOOLS</small>
+                </span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-controls="navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="navigation" id="navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="admissions.html">Admissions</a>
+                <a href="staff.html">Our Staff</a>
+                <a href="news.html">News</a>
+                <a href="contact.html" class="active">Contact</a>
+                <a href="admissions.html" class="primary-button">Apply Now</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- CONTACT HERO -->
+        <section class="contact-hero">
+            <div class="contact-hero-content">
+                <p class="section-label">WE'D LOVE TO HEAR FROM YOU</p>
+
+                <h1>Contact Us</h1>
+
+                <p>
+                    Have a question or need more information?
+                    Send us a message using the form below.
+                </p>
+            </div>
+        </section>
+
+        <!-- CONTACT INTRO -->
+        <section class="contact-intro section-padding">
+            <div class="container">
+                <p class="section-label">GET IN TOUCH</p>
+
+                <h2>We're Here to Help</h2>
+
+                <p>
+                    Whether you are a parent, guardian, prospective student
+                    or member of the community, this page provides a way to
+                    make an enquiry.
+                </p>
+            </div>
+        </section>
+
+        <!-- CONTACT DETAILS AND FORM -->
+        <section class="contact-main section-padding">
+            <div class="container contact-layout">
+
+                <!-- CONTACT INFORMATION -->
+                <div class="contact-information">
+
+                    <p class="section-label">CONTACT INFORMATION</p>
+
+                    <h2>Get in Touch With Us</h2>
+
+                    <p class="contact-description">
+                        We welcome enquiries from parents, guardians,
+                        prospective students and members of our community.
+                        Reach out to us through any of the channels below.
+                    </p>
+
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon" aria-hidden="true">
+                            <span>⌖</span>
+                        </div>
+
+                        <div>
+                            <h3>Our Address</h3>
+                            <p>26 Opebi Road, Ikeja, Lagos</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon" aria-hidden="true">
+                            <span>☎</span>
+                        </div>
+
+                        <div>
+                            <h3>Phone Number</h3>
+                            <p>
+                                <a href="tel:+2349063135544">
+                                    +234 906 313 5544
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon" aria-hidden="true">
+                            <span>✉</span>
+                        </div>
+
+                        <div>
+                            <h3>Email Address</h3>
+                            <p>
+                                 <a href="mailto:mrsoftprojects@gmail.com">
+                                    info@brightfutureschools.sch.ng
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- CONTACT FORM -->
+                <div class="contact-form-container">
+
+                    <p class="section-label">SEND A MESSAGE</p>
+
+                    <h2>Make an Enquiry</h2>
+
+                    <form action="https://api.web3forms.com/submit" id="contactForm" class="contact-form">
+                        <input type="hidden" name="access_key" value="5f8ce137-82ee-4a0a-9b40-ed83a01ce1d4">
+
+                        <div class="form-group">
+                            <label for="contactName">Full Name</label>
+
+                            <input
+                                type="text"
+                                id="contactName"
+                                name="contactName"
+                                placeholder="Enter your full name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address</label>
+
+                            <input
+                                type="email"
+                                id="contactEmail"
+                                name="contactEmail"
+                                placeholder="Enter your email address"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactPhone">Phone Number</label>
+
+                            <input
+                                type="tel"
+                                id="contactPhone"
+                                name="contactPhone"
+                                placeholder="Enter your phone number">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactSubject">Subject</label>
+
+                            <select
+                                id="contactSubject"
+                                name="contactSubject"
+                                required>
+
+                                <option value="">Choose an enquiry type</option>
+                                <option value="Admissions">Admissions</option>
+                                <option value="General Enquiry">General Enquiry</option>
+                                <option value="School Information">School Information</option>
+                                <option value="Other">Other</option>
+
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactMessage">Your Message</label>
+
+                            <textarea
+                                id="contactMessage"
+                                name="contactMessage"
+                                rows="5"
+                                placeholder="Write your message here..."
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="primary-button">
+                            Send Message
+                        </button>
+
+                        <p
+                            id="contactFormMessage"
+                            class="form-message"
+                            aria-live="polite">
+                        </p>
+
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- LOCATION SECTION -->
+        <section class="contact-location section-padding">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">FIND US</p>
+
+                    <h2>Our School Location</h2>
+
+                    <p>
+                        Visit the head office at 26 Opebi Road, Ikeja, Lagos.
+                        Confirm the relevant campus address before adding a
+                        campus-specific map.
+                    </p>
+                </div>
+
+                <div class="location-placeholder">
+                    <div class="location-placeholder-content">
+
+                        <span class="location-symbol">⌖</span>
+
+                        <h3>Bright Furture Schools Head Office</h3>
+
+                        <p>
+                            Estate, Plot 3, Road, 1 Centenary Ave, Rumuworlu, Umuola, Rivers
+                        </p>
+
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248.45614584763567!2d7.017278912731942!3d4.8896297823648736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1069d20996d6b4db%3A0xdfae0198554aced2!2sM-R%20International%20Nig.%20Ltd.!5e0!3m2!1sen!2sng!4v1796883175381!5m2!1sen!2sng"
+                        width="600" 
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+
+            <!-- FOOTER ABOUT -->
+            <div class="footer-about">
+
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-mark">B</span>
+
+                    <span class="logo-text">
+                        BTIGHT FURTURE
+                        <small>SCHOOLS</small>
+                    </span>
+                </a>
+
+                <p>
+                    Show forth the light. Building a generation of
+                    confident, responsible and successful learners.
+                </p>
+
+            </div>
+
+
+            <!-- FOOTER LINKS -->
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="admissions.html">Admissions</a>
+                <a href="staff.html">Our Staff</a>
+                <a href="news.html">Latest News</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+            <!-- FOOTER CONTACT -->
+            <div class="footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <p>Estate, Plot 3, Road, 1 Centenary Ave, Rumuworlu, Umuola, Rivers</p>
+
+                <p>
+                     <a href="tel:+2349150572761">
+                         +234 915 057 2761
+                    </a> <br>    
+                    <a href="tel:+2348164582245">+234 816 458 2245</a> <br>
+                    <a href="tel:+2348144894987">+234 814 489 4987</a> <br>
+                </p>
+
+                <p>
+                    <a href="mailto:mrsoftprojects@gmail.com">
+                        info@brightfutureschools.sch.ng
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+            <p>
+                &copy; <span id="year"></span>
+                Bright Furture Schools — Student Project
+            </p>
+        </div>
+    </footer>
+
+    <script src="./assets/js/script.js"></script>
+
+</body>
+</html>
