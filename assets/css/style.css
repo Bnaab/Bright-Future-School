@@ -373,6 +373,8 @@ button.primary-button {
    ========================================================= */
 
 .news-ticker {
+    /* position: sticky;
+    width: 100%; */
     min-height: 65px;
     padding: 15px 6%;
     display: flex;
@@ -381,6 +383,7 @@ button.primary-button {
     background: var(--green);
     color: var(--white);
     overflow: hidden;
+
 }
 
 .ticker-label {
@@ -391,7 +394,7 @@ button.primary-button {
     white-space: nowrap;
 }
 
-.ticker-window {
+.ticker-window {  
     flex: 1;
     min-width: 0;
     overflow: hidden;

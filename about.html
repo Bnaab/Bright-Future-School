@@ -13,12 +13,13 @@
     <link rel="shortcut icon" href="./assets/img/favicon.jpeg" type="image/x-icon">
 
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> -->
 </head>
 
 <body>
 
     <!-- TOP BAR -->
-    <div class="top-bar">
+    <div class="top-bar" data-aos="fade-up" data-aos-duration="1500">
         <div class="top-container">
             <p>Estate, Plot 3, Road, 1 Centenary Ave, Rumuworlu, Umuola, Rivers</p>
 
@@ -30,7 +31,7 @@
     </div>
 
     <!-- HEADER -->
-    <header class="header">
+    <header class="header" data-aos="fade-down" data-aos-duration="1500"  >
         <div class="header-container">
 
             <a href="index.html" class="logo">
@@ -61,13 +62,13 @@
                 <a href="staff.html">Our Staff</a>
                 <a href="news.html">News</a>
                 <a href="contact.html">Contact</a>
-                <a href="admissions.html" class="apply-button">Apply Now ↗</a>
+                <a href="admissions.html" class="apply-button">Apply Now</a>
             </nav>
 
         </div>
     </header>
 
-    <main>
+    <main data-aos="fade-up" data-aos-duration="1500">
 
         <!-- ABOUT HERO -->
         <section class="inner-hero">
@@ -96,7 +97,7 @@
         </div>
 
         <!-- INTRODUCTION -->
-        <section class="about-intro section-padding">
+        <section class="about-intro section-padding" data-aos="fade-right" data-aos-duration="1500">
 
             <div class="about-image">
                 <img src="./assets/img/schoolcampus.jpg" alt="Bright school campus">
@@ -129,7 +130,7 @@
         </section>
 
         <!-- NEWS TICKER-->
-          <section class="news-ticker-section">
+          <section class="news-ticker-section" data-aos="fade-right" data-aos-duration="1500">
             <div class="container ticker-container">
 
                 <div class="ticker-label">LATEST UPDATES</div>
@@ -350,7 +351,15 @@
         </div>
     </footer>
     
-    <script src="./assets/js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+</script>
 
 </body>
 </html>
