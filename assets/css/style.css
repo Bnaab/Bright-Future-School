@@ -7,11 +7,13 @@
 /* =========================================================
    1. GENERAL SETTINGS
    ========================================================= */
-
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+   
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
     /* overflow: hidden; */
 }
 
@@ -755,6 +757,8 @@ button.primary-button {
     padding: 90px 6%;
     display: flex;
     align-items: center;
+    height: 100%;
+    position: relative;
     background: var(--cream);
 }
 
@@ -782,9 +786,9 @@ button.primary-button {
     right: 0;
     bottom: 0;
     width: 50%;
-    height: 460px;
-    position: relative;
-    overflow: hidden;
+    height: 100%;
+    /* position: relative;
+    overflow: hidden; */
 }
 
 
@@ -927,6 +931,12 @@ button.primary-button {
     font-size: clamp(45px, 6vw, 72px);
     line-height: 1.15;
     margin: 20px 0;
+}
+
+.admission-hero-image{
+    position: relative;
+    /* width: 50%; */
+    height: 430px;
 }
 
 .admission-hero h1 span {
@@ -2096,7 +2106,14 @@ button.primary-button {
     /* ABOUT PAGE */
 
     .inner-hero {
+        display: flex;
+        flex-direction: column;
         min-height: 320px;
+    }
+
+    .inner-hero .inner-hero-image{
+       width: 80%;
+       padding-top: 2rem;
     }
 
     .about-intro,
@@ -2128,7 +2145,13 @@ button.primary-button {
     /* ADMISSIONS PAGE */
 
     .admission-hero {
+        display: flex;
+        flex-direction: column;
         min-height: 350px;
+    }
+    .admission-hero-image{
+        width: 100%;
+        padding-top: 2rem;
     }
 
     .admission-intro {
