@@ -1,6 +1,6 @@
 
 // ======================================
-// BRIGHT FURTURE SCHOOLS WEBSITE JAVASCRIPT
+// BRIGHT FUTURE SCHOOLS WEBSITE JAVASCRIPT
 // ======================================
 
 
@@ -133,7 +133,7 @@ const admissionForm = document.getElementById("admissionForm");
 
 if (admissionForm) {
 
-    admissionForm.addEventListener("submit", function (event) {
+    admissionForm.addEventListener("submit", async function (event) {
 
         event.preventDefault();
 
@@ -153,17 +153,72 @@ if (admissionForm) {
             ? parentNameInput.value.trim()
             : "Parent";
 
-        if (message) {
+        // Prevent multiple submissions
+        const submitButton = admissionForm.querySelector('[type="submit"]');
 
-            message.textContent =
-                "Thank you, " + parentName +
-                "! Your enquiry has been recorded for this demonstration. It has not been sent to the school.";
-
-            message.style.color = "#183c32";
-
+        if (submitButton && submitButton.disabled) {
+            return;
         }
 
-        admissionForm.reset();
+        if (submitButton) {
+            submitButton.disabled = true;
+        }
+
+        if (message) {
+            message.textContent = "Sending your enquiry...";
+            message.style.color = "#183c32";
+        }
+
+        try {
+
+            const response = await fetch(
+                "https://api.web3forms.com/submit",
+                {
+                    method: "POST",
+                    body: new FormData(admissionForm)
+                }
+            );
+
+            const data = await response.json();
+
+            if (!response.ok || !data.success) {
+
+                throw new Error(data.message || "Unable to send enquiry.");
+
+            }
+
+            if (message) {
+
+                message.textContent =
+                    "Thank you, " + parentName +
+                    "! Your admission enquiry has been sent successfully.";
+
+                message.style.color = "#183c32";
+
+            }
+
+            admissionForm.reset();
+
+        } catch (error) {
+
+            console.error("Admission Form Error:", error);
+
+            if (message) {
+
+                message.textContent =
+                    "Sorry, your enquiry could not be sent. Please try again.";
+
+                message.style.color = "red";
+
+            }
+
+        } finally {
+
+            if (submitButton) {
+                submitButton.disabled = false;
+            }
+
+        }
 
     });
 
@@ -171,14 +226,14 @@ if (admissionForm) {
 
 
 // ======================================
-// 5. CONTACT FORM
+// 5. CONTACT FORM WITH WEB3FORMS
 // ======================================
 
 const contactForm = document.getElementById("contactForm");
 
 if (contactForm) {
 
-    contactForm.addEventListener("submit", function (event) {
+    contactForm.addEventListener("submit", async function (event) {
 
         event.preventDefault();
 
@@ -194,21 +249,79 @@ if (contactForm) {
 
         }
 
+        // Prevent multiple submissions
+        const submitButton = contactForm.querySelector('[type="submit"]');
+
+        if (submitButton && submitButton.disabled) {
+            return;
+        }
+
+        if (submitButton) {
+            submitButton.disabled = true;
+        }
+
         const contactName = contactNameInput
             ? contactNameInput.value.trim()
             : "Visitor";
 
         if (feedback) {
 
-            feedback.textContent =
-                "Thank you, " + contactName +
-                "! Your message has been recorded for this demonstration. It has not been sent to the school.";
+            feedback.textContent = "Sending your message...";
 
             feedback.style.color = "#183c32";
 
         }
 
-        contactForm.reset();
+        try {
+
+            const response = await fetch(
+                "https://api.web3forms.com/submit",
+                {
+                    method: "POST",
+                    body: new FormData(contactForm)
+                }
+            );
+
+            const data = await response.json();
+
+            if (!response.ok || !data.success) {
+
+                throw new Error(data.message || "Unable to send message.");
+
+            }
+
+            if (feedback) {
+
+                feedback.textContent =
+                    "Thank you, " + contactName +
+                    "! Your message has been sent successfully.";
+
+                feedback.style.color = "#183c32";
+
+            }
+
+            contactForm.reset();
+
+        } catch (error) {
+
+            console.error("Contact Form Error:", error);
+
+            if (feedback) {
+
+                feedback.textContent =
+                    "Sorry, your message could not be sent. Please try again.";
+
+                feedback.style.color = "red";
+
+            }
+
+        } finally {
+
+            if (submitButton) {
+                submitButton.disabled = false;
+            }
+
+        }
 
     });
 
@@ -216,5 +329,5 @@ if (contactForm) {
 
 
 // ======================================
-// END OF BDRIGHT FUTURE SCHOOLS JAVASCRIPT
+// END OF BRIGHT FUTURE SCHOOLS JAVASCRIPT
 // ======================================
