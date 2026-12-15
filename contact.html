@@ -7,8 +7,10 @@
     <title>Contact Us | Bright Furture Schools</title>
 
     <link rel="stylesheet" href="./assets/css/style.css">
-    <link rel="icon" href="./assets/img/staff photo/director.jpg" type="image/x-icon"> 
-    <link rel="shortcut icon" href="./assets/img/favicon.jpeg" type="image/x-icon">   
+    <link rel="icon" href="./assets/img/staff photo/director.jpg" type="image/x-icon">
+    <link rel="shortcut icon" href="./assets/img/favicon.jpeg" type="image/x-icon">
+
+    <!-- AOS CSS -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
@@ -17,7 +19,7 @@
 <body>
 
     <!-- TOP BAR -->
-    <div class="top-bar">
+    <div class="top-bar" data-aos="fade-down">
         <div class="top-container">
             <p>Estate, Plot 3, Road, 1 Centenary Ave, Rumuworlu, Umuola, Rivers</p>
 
@@ -29,7 +31,7 @@
     </div>
 
     <!-- HEADER -->
-    <header class="header">
+    <header class="header" data-aos="fade-down" data-aos-delay="100">
         <div class="header-container">
 
             <a href="index.html" class="logo">
@@ -66,7 +68,7 @@
 
         <!-- CONTACT HERO -->
         <section class="contact-hero">
-            <div class="contact-hero-content">
+            <div class="contact-hero-content" data-aos="fade-up" data-aos-duration="1200">
                 <p class="section-label">WE'D LOVE TO HEAR FROM YOU</p>
 
                 <h1>Contact Us</h1>
@@ -80,7 +82,8 @@
 
         <!-- CONTACT INTRO -->
         <section class="contact-intro section-padding">
-            <div class="container">
+            <div class="container" data-aos="fade-up">
+
                 <p class="section-label">GET IN TOUCH</p>
 
                 <h2>We're Here to Help</h2>
@@ -90,6 +93,7 @@
                     or member of the community, this page provides a way to
                     make an enquiry.
                 </p>
+
             </div>
         </section>
 
@@ -98,7 +102,7 @@
             <div class="container contact-layout">
 
                 <!-- CONTACT INFORMATION -->
-                <div class="contact-information">
+                <div class="contact-information" data-aos="fade-right" data-aos-duration="1200">
 
                     <p class="section-label">CONTACT INFORMATION</p>
 
@@ -110,7 +114,7 @@
                         Reach out to us through any of the channels below.
                     </p>
 
-                    <div class="contact-detail">
+                    <div class="contact-detail" data-aos="fade-up" data-aos-delay="100">
                         <div class="contact-detail-icon" aria-hidden="true">
                             <span><img src="./assets/img/location.png" alt="location"></span>
                         </div>
@@ -121,7 +125,7 @@
                         </div>
                     </div>
 
-                    <div class="contact-detail">
+                    <div class="contact-detail" data-aos="fade-up" data-aos-delay="200">
                         <div class="contact-detail-icon" aria-hidden="true">
                             <span><img src="./assets/img/telephone.png" alt="phone"></span>
                         </div>
@@ -136,7 +140,7 @@
                         </div>
                     </div>
 
-                    <div class="contact-detail">
+                    <div class="contact-detail" data-aos="fade-up" data-aos-delay="300">
                         <div class="contact-detail-icon" aria-hidden="true">
                             <span><img src="./assets/img/email.jpg" alt="email"></span>
                         </div>
@@ -144,7 +148,7 @@
                         <div>
                             <h3>Email Address</h3>
                             <p>
-                                 <a href="mailto:mrsoftprojects@gmail.com">
+                                <a href="mailto:mrsoftprojects@gmail.com">
                                     info@brightfutureschools.sch.ng
                                 </a>
                             </p>
@@ -154,7 +158,7 @@
                 </div>
 
                 <!-- CONTACT FORM -->
-                <div class="contact-form-container">
+                <div class="contact-form-container" data-aos="fade-left" data-aos-duration="1200">
 
                     <p class="section-label">SEND A MESSAGE</p>
 
@@ -163,7 +167,7 @@
                     <form action="https://api.web3forms.com/submit" id="contactForm" class="contact-form">
                         <input type="hidden" name="access_key" value="5f8ce137-82ee-4a0a-9b40-ed83a01ce1d4">
 
-                        <div class="form-group">
+                        <div class="form-group" data-aos="fade-up" data-aos-delay="100">
                             <label for="contactName">Full Name</label>
 
                             <input
@@ -174,7 +178,7 @@
                                 required>
                         </div>
 
-                        <div class="form-group">
+                        <div class="form-group" data-aos="fade-up" data-aos-delay="150">
                             <label for="contactEmail">Email Address</label>
 
                             <input
@@ -185,7 +189,7 @@
                                 required>
                         </div>
 
-                        <div class="form-group">
+                        <div class="form-group" data-aos="fade-up" data-aos-delay="200">
                             <label for="contactPhone">Phone Number</label>
 
                             <input
@@ -195,7 +199,7 @@
                                 placeholder="Enter your phone number">
                         </div>
 
-                        <div class="form-group">
+                        <div class="form-group" data-aos="fade-up" data-aos-delay="250">
                             <label for="contactSubject">Subject</label>
 
                             <select
@@ -212,7 +216,7 @@
                             </select>
                         </div>
 
-                        <div class="form-group">
+                        <div class="form-group" data-aos="fade-up" data-aos-delay="300">
                             <label for="contactMessage">Your Message</label>
 
                             <textarea
@@ -223,7 +227,7 @@
                                 required></textarea>
                         </div>
 
-                        <button type="submit" class="primary-button">
+                        <button type="submit" class="primary-button" data-aos="fade-up" data-aos-delay="350">
                             Send Message
                         </button>
 
@@ -243,7 +247,7 @@
         <section class="contact-location section-padding">
             <div class="container">
 
-                <div class="section-heading">
+                <div class="section-heading" data-aos="fade-up">
                     <p class="section-label">FIND US</p>
 
                     <h2>Our School Location</h2>
@@ -256,7 +260,7 @@
                 </div>
 
                 <div class="location-placeholder">
-                    <div class="location-placeholder-content">
+                    <div class="location-placeholder-content" data-aos="zoom-in">
 
                         <!-- <span class="location-symbol"><img src="./assets/img/location.png" alt="location" height="50" width="30"></span> -->
 
@@ -266,17 +270,18 @@
                             Estate, Plot 3, Road, 1 Centenary Ave, Rumuworlu, Umuola, Rivers
                         </p>
 
-                    <div class="map-container">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248.45614584763567!2d7.017278912731942!3d4.8896297823648736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1069d20996d6b4db%3A0xdfae0198554aced2!2sM-R%20International%20Nig.%20Ltd.!5e0!3m2!1sen!2sng!4v1796883175381!5m2!1sen!2sng"
-                        width="600" 
-                        height="450"
-                        style="border:0;"
-                        allowfullscreen="" loading="lazy"
-                        referrerpolicy="strict-origin-when-cross-origin"></iframe>
-                    </div>
+                        <div class="map-container" data-aos="fade-up" data-aos-delay="200">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248.45614584763567!2d7.017278912731942!3d4.8896297823648736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1069d20996d6b4db%3A0xdfae0198554aced2!2sM-R%20International%20Nig.%20Ltd.!5e0!3m2!1sen!2sng!4v1796883175381!5m2!1sen!2sng"
+                                width="600"
+                                height="450"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="strict-origin-when-cross-origin">
+                            </iframe>
+                        </div>
 
                     </div>
-
                 </div>
 
             </div>
@@ -284,13 +289,12 @@
 
     </main>
 
-
     <!-- FOOTER -->
     <footer class="footer">
         <div class="container footer-container">
 
             <!-- FOOTER ABOUT -->
-            <div class="footer-about">
+            <div class="footer-about" data-aos="fade-up">
 
                 <a href="index.html" class="logo footer-logo">
                     <span class="logo-mark">B</span>
@@ -308,9 +312,8 @@
 
             </div>
 
-
             <!-- FOOTER LINKS -->
-            <div class="footer-links">
+            <div class="footer-links" data-aos="fade-up" data-aos-delay="150">
 
                 <h3>Quick Links</h3>
 
@@ -324,16 +327,16 @@
             </div>
 
             <!-- FOOTER CONTACT -->
-            <div class="footer-contact">
+            <div class="footer-contact" data-aos="fade-up" data-aos-delay="300">
 
                 <h3>Contact Us</h3>
 
                 <p>Estate, Plot 3, Road, 1 Centenary Ave, Rumuworlu, Umuola, Rivers</p>
 
                 <p>
-                     <a href="tel:+2349150572761">
-                         +234 915 057 2761
-                    </a> <br>    
+                    <a href="tel:+2349150572761">
+                        +234 915 057 2761
+                    </a> <br>
                     <a href="tel:+2348164582245">+234 816 458 2245</a> <br>
                     <a href="tel:+2348144894987">+234 814 489 4987</a> <br>
                 </p>
@@ -349,7 +352,7 @@
         </div>
 
         <!-- FOOTER BOTTOM -->
-        <div class="footer-bottom">
+        <div class="footer-bottom" data-aos="fade-up">
             <p>
                 &copy; <span id="year"></span>
                 Bright Furture Schools — Student Project
@@ -357,12 +360,18 @@
         </div>
     </footer>
 
-        <script>
-    AOS.init({
-        duration: 1000,
-        once: true
-    });
+    <!-- AOS JavaScript -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100,
+            easing: "ease-out-cubic"
+        });
     </script>
+
     <script src="./assets/js/script.js"></script>
 
 </body>

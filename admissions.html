@@ -12,6 +12,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="shortcut icon" href="./assets/img/favicon.jpeg" type="image/x-icon">
+
+    <!-- AOS CSS -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
@@ -20,7 +22,7 @@
 <body>
 
     <!-- TOP BAR -->
-    <div class="top-bar" data-aos="fade-up">
+    <div class="top-bar" data-aos="fade-down">
         <div class="top-container">
             <p>Estate, Plot 3, Road, 1 Centenary Ave, Rumuworlu, Umuola, Rivers</p>
 
@@ -32,7 +34,7 @@
     </div>
 
     <!-- HEADER -->
-    <header class="header" data-aos="fade-down">
+    <header class="header" data-aos="fade-down" data-aos-delay="100">
         <div class="header-container">
 
             <a href="index.html" class="logo">
@@ -70,11 +72,12 @@
         </div>
     </header>
 
-    <main data-aos="fade-up">
+    <main>
 
         <!-- ADMISSIONS HERO -->
         <section class="admission-hero">
-            <div class="admission-hero-content">
+
+            <div class="admission-hero-content" data-aos="fade-right" data-aos-duration="1200">
 
                 <span class="eyebrow">JOIN THE BRIGHT FURTURED FAMILY</span>
 
@@ -89,26 +92,27 @@
                     academic excellence and personal development.
                 </p>
 
-                <a href="#application" class="primary-button">
-                    Start Your Application 
+                <a href="#application" class="primary-button" data-aos="fade-up" data-aos-delay="300">
+                    Start Your Application
                 </a>
 
             </div>
 
-            <div class="admission-hero-image">
+            <div class="admission-hero-image" data-aos="fade-left" data-aos-duration="1200">
                 <img src="./assets/img/highstudent.webp" alt="Students at Bright Schools">
             </div>
+
         </section>
 
         <!-- BREADCRUMB -->
-        <div class="breadcrumb" data-aos="zoom-in">
+        <div class="breadcrumb" data-aos="fade-up">
             <a href="index.html">Home</a> / Admissions
         </div>
 
         <!-- INTRODUCTION -->
-        <section class="admission-intro section-padding" data-aos="fade-up">
+        <section class="admission-intro section-padding">
 
-            <div class="admission-intro-text" data-aos="fade-left" data-aos-duration="1500" >
+            <div class="admission-intro-text" data-aos="fade-right" data-aos-duration="1200">
 
                 <span class="eyebrow">ADMISSIONS AT BRIGHT FURTURE</span>
 
@@ -126,23 +130,23 @@
                     the appropriate learning pathway for their children.
                 </p>
 
-                <a href="#requirements" class="primary-button" data-aos="fade-right" data-aos-duration="2000">
-                    View Requirements 
+                <a href="#requirements" class="primary-button" data-aos="fade-up" data-aos-delay="200">
+                    View Requirements
                 </a>
 
             </div>
 
-            <div class="admission-intro-image" data-aos="fade-right" data-aos-duration="1500">
+            <div class="admission-intro-image" data-aos="fade-left" data-aos-duration="1200">
                 <img src="./assets/img/primary2.webp" alt="Students at Bright Schools">
             </div>
 
         </section>
 
         <!-- NEWS TICKER -->
-          <section class="news-ticker-section" data-aos="fade-up" >
+        <section class="news-ticker-section" data-aos="fade-up">
             <div class="container ticker-container">
 
-                <div class="ticker-label">LATEST UPDATES</div>
+                <div class="ticker-label" data-aos="fade-right">LATEST UPDATES</div>
 
                 <div class="ticker-window">
                     <div class="ticker-track" id="tickerTrack">
@@ -162,11 +166,11 @@
         </section>
 
         <!-- AVAILABLE SCHOOL LEVELS -->
-        <section class="admission-levels section-padding" data-aos="fade-up">
+        <section class="admission-levels section-padding">
 
-            <div class="section-heading" data-aos="zoom-in">
+            <div class="section-heading" data-aos="fade-up">
 
-                <span class="eyebrow">OUR LEARNING PATHWAYS</span> 
+                <span class="eyebrow">OUR LEARNING PATHWAYS</span>
 
                 <h2>Find the right stage for your child.</h2>
 
@@ -179,7 +183,7 @@
 
             <div class="admission-level-grid">
 
-                <div class="level-card" data-aos="fade-right ">
+                <div class="level-card" data-aos="fade-up" data-aos-delay="100">
                     <span>01</span>
 
                     <h3>Crèche & Nursery</h3>
@@ -190,7 +194,7 @@
                     </p>
                 </div>
 
-                <div class="level-card" data-aos="fade-up" >
+                <div class="level-card" data-aos="fade-up" data-aos-delay="200">
                     <span>02</span>
 
                     <h3>Primary School</h3>
@@ -201,7 +205,7 @@
                     </p>
                 </div>
 
-                <div class="level-card" data-aos="fade-down">
+                <div class="level-card" data-aos="fade-up" data-aos-delay="300">
                     <span>03</span>
 
                     <h3>Secondary School</h3>
@@ -212,7 +216,7 @@
                     </p>
                 </div>
 
-                <div class="level-card" data-aos="fade-right">
+                <div class="level-card" data-aos="fade-up" data-aos-delay="400">
                     <span>04</span>
 
                     <h3>Sixth Form</h3>
@@ -228,9 +232,9 @@
         </section>
 
         <!-- ADMISSION REQUIREMENTS -->
-        <section class="requirements-section section-padding" id="requirements" data-aos="fade-up">
+        <section class="requirements-section section-padding" id="requirements">
 
-            <div class="section-heading" data-aos="zoom-in">
+            <div class="section-heading" data-aos="fade-up">
 
                 <span class="eyebrow">WHAT YOU NEED</span>
 
@@ -244,9 +248,9 @@
 
             </div>
 
-            <div class="requirements-container" data-aos="fade-left ">
+            <div class="requirements-container">
 
-                <div class="requirement-item">
+                <div class="requirement-item" data-aos="fade-right" data-aos-delay="100">
                     <span>01</span>
 
                     <div>
@@ -255,7 +259,7 @@
                     </div>
                 </div>
 
-                <div class="requirement-item" data-aos="fade-left">
+                <div class="requirement-item" data-aos="fade-left" data-aos-delay="150">
                     <span>02</span>
 
                     <div>
@@ -264,7 +268,7 @@
                     </div>
                 </div>
 
-                <div class="requirement-item " data-aos="fade-right">
+                <div class="requirement-item" data-aos="fade-right" data-aos-delay="200">
                     <span>03</span>
 
                     <div>
@@ -273,7 +277,7 @@
                     </div>
                 </div>
 
-                <div class="requirement-item" data-aos="fade-right">
+                <div class="requirement-item" data-aos="fade-left" data-aos-delay="250">
                     <span>04</span>
 
                     <div>
@@ -282,7 +286,7 @@
                     </div>
                 </div>
 
-                <div class="requirement-item">
+                <div class="requirement-item" data-aos="fade-up" data-aos-delay="300">
                     <span>05</span>
 
                     <div>
@@ -293,7 +297,7 @@
 
             </div>
 
-            <p class="requirement-note">
+            <p class="requirement-note" data-aos="fade-up">
                 Note: These are illustrative project requirements.
                 Confirm the exact requirements with the relevant
                 Bright furture campus.
@@ -304,7 +308,7 @@
         <!-- ADMISSION PROCESS -->
         <section class="process-section section-padding">
 
-            <div class="section-heading">
+            <div class="section-heading" data-aos="fade-up">
 
                 <span class="eyebrow">HOW TO APPLY</span>
 
@@ -317,9 +321,9 @@
 
             </div>
 
-            <div class="process-grid" data-aos="fade-up">
+            <div class="process-grid">
 
-                <div class="process-card">
+                <div class="process-card" data-aos="fade-up" data-aos-delay="100">
                     <span>01</span>
 
                     <h3>Make Enquiries</h3>
@@ -330,7 +334,7 @@
                     </p>
                 </div>
 
-                <div class="process-card">
+                <div class="process-card" data-aos="fade-up" data-aos-delay="200">
                     <span>02</span>
 
                     <h3>Submit Application</h3>
@@ -341,7 +345,7 @@
                     </p>
                 </div>
 
-                <div class="process-card">
+                <div class="process-card" data-aos="fade-up" data-aos-delay="300">
                     <span>03</span>
 
                     <h3>Assessment</h3>
@@ -352,7 +356,7 @@
                     </p>
                 </div>
 
-                <div class="process-card">
+                <div class="process-card" data-aos="fade-up" data-aos-delay="400">
                     <span>04</span>
 
                     <h3>Admission Offer</h3>
@@ -368,9 +372,9 @@
         </section>
 
         <!-- APPLICATION FORM -->
-        <section class="application-section section-padding" id="application" data-aos="zoom-in">
+        <section class="application-section section-padding" id="application">
 
-            <div class="application-heading">
+            <div class="application-heading" data-aos="fade-up">
 
                 <span class="eyebrow">TAKE THE FIRST STEP</span>
 
@@ -384,8 +388,10 @@
             </div>
 
             <form action="https://api.web3forms.com/submit" method="POST" class="admission-form" id="admissionForm">
+
                 <input type="hidden" name="access_key" value="5f8ce137-82ee-4a0a-9b40-ed83a01ce1d4">
-                <div class="form-group">
+
+                <div class="form-group" data-aos="fade-up" data-aos-delay="100">
                     <label for="parentName">Parent/Guardian Name</label>
 
                     <input
@@ -397,7 +403,7 @@
                     >
                 </div>
 
-                <div class="form-group">
+                <div class="form-group" data-aos="fade-up" data-aos-delay="150">
                     <label for="studentName">Student Name</label>
 
                     <input
@@ -409,7 +415,7 @@
                     >
                 </div>
 
-                <div class="form-group">
+                <div class="form-group" data-aos="fade-up" data-aos-delay="200">
                     <label for="email">Email Address</label>
 
                     <input
@@ -421,7 +427,7 @@
                     >
                 </div>
 
-                <div class="form-group">
+                <div class="form-group" data-aos="fade-up" data-aos-delay="250">
                     <label for="phone">Phone Number</label>
 
                     <input
@@ -433,7 +439,7 @@
                     >
                 </div>
 
-                <div class="form-group">
+                <div class="form-group" data-aos="fade-up" data-aos-delay="300">
                     <label for="schoolLevel">Preferred School Level</label>
 
                     <select id="schoolLevel" name="schoolLevel" required>
@@ -445,7 +451,7 @@
                     </select>
                 </div>
 
-                <div class="form-group">
+                <div class="form-group" data-aos="fade-up" data-aos-delay="350">
                     <label for="campus">Preferred Campus</label>
 
                     <input
@@ -457,7 +463,7 @@
                     >
                 </div>
 
-                <div class="form-group full-width">
+                <div class="form-group full-width" data-aos="fade-up" data-aos-delay="400">
                     <label for="message">Additional Information</label>
 
                     <textarea
@@ -468,10 +474,10 @@
                     ></textarea>
                 </div>
 
-                <div class="form-submit">
+                <div class="form-submit" data-aos="fade-up" data-aos-delay="450">
 
-                    <button type="submit" data-aos="fade-right" class="primary-button">
-                        Submit Enquiry 
+                    <button type="submit" class="primary-button">
+                        Submit Enquiry
                     </button>
 
                     <p id="formMessage" aria-live="polite"></p>
@@ -483,7 +489,7 @@
         </section>
 
         <!-- CALL TO ACTION -->
-        <section class="cta-section">
+        <section class="cta-section" data-aos="fade-up">
 
             <div>
 
@@ -495,8 +501,8 @@
                     Discover an educational experience built around excellence.
                 </p>
 
-                <a href="contact.html" class="primary-button">
-                    Contact Us 
+                <a href="contact.html" class="primary-button" data-aos="zoom-in" data-aos-delay="200">
+                    Contact Us
                 </a>
 
             </div>
@@ -505,11 +511,12 @@
 
     </main>
 
-   <footer class="footer">
+    <footer class="footer">
+
         <div class="container footer-container">
 
             <!-- FOOTER ABOUT -->
-            <div class="footer-about">
+            <div class="footer-about" data-aos="fade-up">
 
                 <a href="index.html" class="logo footer-logo">
                     <span class="logo-mark">B</span>
@@ -528,7 +535,7 @@
             </div>
 
             <!-- FOOTER LINKS -->
-            <div class="footer-links">
+            <div class="footer-links" data-aos="fade-up" data-aos-delay="150">
 
                 <h3>Quick Links</h3>
 
@@ -542,22 +549,22 @@
             </div>
 
             <!-- FOOTER CONTACT -->
-            <div class="footer-contact">
+            <div class="footer-contact" data-aos="fade-up" data-aos-delay="300">
 
                 <h3>Contact Us</h3>
 
                 <p>Estate, Plot 3, Road, 1 Centenary Ave, Rumuworlu, Umuola, Rivers</p>
 
                 <p>
-                     <a href="tel:+2349150572761">
-                         +234 915 057 2761
-                    </a> <br>    
+                    <a href="tel:+2349150572761">
+                        +234 915 057 2761
+                    </a> <br>
                     <a href="tel:+2348164582245">+234 816 458 2245</a> <br>
                     <a href="tel:+2348144894987">+234 814 489 4987</a> <br>
                 </p>
 
                 <p>
-                      <a href="mailto:mrsoftprojects@gmail.com">
+                    <a href="mailto:mrsoftprojects@gmail.com">
                         info@brightfutureschools.sch.ng
                     </a>
                 </p>
@@ -573,17 +580,22 @@
                 Bright furture Schools — Student Project
             </p>
         </div>
+
     </footer>
-    
+
     <script src="./assets/js/script.js"></script>
+
+    <!-- AOS JavaScript -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
     <script>
-    AOS.init({
-        duration: 1000,
-        once: true
-    });
-    </script> 
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100,
+            easing: "ease-out-cubic"
+        });
+    </script>
 
 </body>
 </html>
